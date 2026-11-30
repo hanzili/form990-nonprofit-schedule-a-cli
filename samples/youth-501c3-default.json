@@ -1,0 +1,228 @@
+{
+  "id": "youth-501c3-default",
+  "name": "$1.45M Community Youth 501(c)(3)",
+  "badge": "Default · 81.4% Program · 36.8% Sch A Alert",
+  "description": "Preloaded $1.45M youth nonprofit with 81.4% Program Ratio, one $450K major donor clipped by the Schedule A 2% cap (dropping Public Support from 62.0% to 36.8%), 4 restricted grants, and 2 UBIT silos proving IRC §512(a)(6) non-netting.",
+  "profile": {
+    "orgName": "Harborlight Community Youth Foundation",
+    "einMasked": "XX-XXX4821",
+    "taxYear": 2025,
+    "fiscalYearEndMonth": 12,
+    "prior3YrAvgGrossReceiptsCents": 68500000,
+    "currentGrossReceiptsCents": 145000000,
+    "totalAssetsEndOfYearCents": 112000000,
+    "unrestrictedLiquidAssetsCents": 54500000,
+    "totalContributedRevenueCents": 101500000,
+    "unrestrictedRevenueCents": 99500000,
+    "beginningUnrestrictedNetAssetsCents": 46000000,
+    "publicSupportTestType": "170b1Avi",
+    "daysLateFiled": 0,
+    "hasForm8868Extension": false
+  },
+  "expenses": [
+    {
+      "id": "exp-1",
+      "partIXLine": "Lines 1-3",
+      "label": "Youth Scholarships & Partner Mini-Grants",
+      "totalCents": 21500000,
+      "allocationBasis": "direct_program",
+      "programPct": 100,
+      "mgPct": 0,
+      "fundraisingPct": 0
+    },
+    {
+      "id": "exp-2",
+      "partIXLine": "Lines 5-10",
+      "label": "Salaries, Employee Benefits & Payroll Taxes (FTE Time Study)",
+      "totalCents": 74000000,
+      "allocationBasis": "fte",
+      "programPct": 82.5,
+      "mgPct": 11.5,
+      "fundraisingPct": 6
+    },
+    {
+      "id": "exp-3",
+      "partIXLine": "Line 16",
+      "label": "Youth Center Occupancy, Rent & Utilities (Sq. Footage)",
+      "totalCents": 16500000,
+      "allocationBasis": "sqft",
+      "programPct": 84,
+      "mgPct": 12,
+      "fundraisingPct": 4
+    },
+    {
+      "id": "exp-4",
+      "partIXLine": "Line 11",
+      "label": "Audit CPA, Legal & Grant Compliance Fees",
+      "totalCents": 5800000,
+      "allocationBasis": "direct_mg",
+      "programPct": 15,
+      "mgPct": 75,
+      "fundraisingPct": 10
+    },
+    {
+      "id": "exp-5",
+      "partIXLine": "Lines 12-14",
+      "label": "IT, Cloud CRM, Donor Database & Office Operations",
+      "totalCents": 6200000,
+      "allocationBasis": "fte",
+      "programPct": 55,
+      "mgPct": 20,
+      "fundraisingPct": 25
+    },
+    {
+      "id": "exp-6",
+      "partIXLine": "Line 22",
+      "label": "Depreciation (STEM Lab Equipment & Vehicles)",
+      "totalCents": 4400000,
+      "allocationBasis": "sqft",
+      "programPct": 85,
+      "mgPct": 15,
+      "fundraisingPct": 0
+    },
+    {
+      "id": "exp-7",
+      "partIXLine": "Line 24a",
+      "label": "After-School Curriculum, Meals & Field Trips",
+      "totalCents": 13600000,
+      "allocationBasis": "direct_program",
+      "programPct": 100,
+      "mgPct": 0,
+      "fundraisingPct": 0
+    },
+    {
+      "id": "exp-8",
+      "partIXLine": "Line 24b",
+      "label": "Annual Gala & Donor Cultivation Direct Costs",
+      "totalCents": 3000000,
+      "allocationBasis": "direct_fundraising",
+      "programPct": 0,
+      "mgPct": 0,
+      "fundraisingPct": 100
+    }
+  ],
+  "scheduleAYears": [
+    {
+      "year": 2021,
+      "giftsGrantsContributionsCents": 6800000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 1200000,
+      "investmentIncomeCents": 4200000,
+      "netUbiCents": 800000,
+      "otherIncomeCents": 400000
+    },
+    {
+      "year": 2022,
+      "giftsGrantsContributionsCents": 9200000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 1800000,
+      "investmentIncomeCents": 6500000,
+      "netUbiCents": 1200000,
+      "otherIncomeCents": 600000
+    },
+    {
+      "year": 2023,
+      "giftsGrantsContributionsCents": 11800000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 2400000,
+      "investmentIncomeCents": 9800000,
+      "netUbiCents": 1600000,
+      "otherIncomeCents": 900000
+    },
+    {
+      "year": 2024,
+      "giftsGrantsContributionsCents": 15810000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 3100000,
+      "investmentIncomeCents": 14500000,
+      "netUbiCents": 1900000,
+      "otherIncomeCents": 1100000
+    },
+    {
+      "year": 2025,
+      "giftsGrantsContributionsCents": 59000000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 4400000,
+      "investmentIncomeCents": 16200000,
+      "netUbiCents": 2400000,
+      "otherIncomeCents": 790000
+    }
+  ],
+  "majorDonors": [
+    {
+      "id": "donor-1",
+      "label": "Founding Family Private Foundation (Donor A)",
+      "isPublicCharityOrGovt": false,
+      "fiveYearTotalCents": 45000000
+    },
+    {
+      "id": "donor-2",
+      "label": "Metro Community Foundation (501(c)(3) Public Charity)",
+      "isPublicCharityOrGovt": true,
+      "fiveYearTotalCents": 18500000
+    }
+  ],
+  "restrictedGrants": [
+    {
+      "id": "grant-1",
+      "fundName": "STEM Robotics Lab Capital Grant",
+      "restrictionType": "purpose",
+      "beginningBalanceCents": 14000000,
+      "newAdditionsCents": 12000000,
+      "releasesToUnrestrictedCents": 16500000,
+      "notes": "Released as lab workstations and robotics kits placed in service."
+    },
+    {
+      "id": "grant-2",
+      "fundName": "Summer Literacy & Reading Corps Grant",
+      "restrictionType": "purpose",
+      "beginningBalanceCents": 6500000,
+      "newAdditionsCents": 11000000,
+      "releasesToUnrestrictedCents": 13500000,
+      "notes": "Covers summer educator stipends and books."
+    },
+    {
+      "id": "grant-3",
+      "fundName": "2026 Youth Counseling Multi-Year Pledge",
+      "restrictionType": "time",
+      "beginningBalanceCents": 8000000,
+      "newAdditionsCents": 15000000,
+      "releasesToUnrestrictedCents": 8000000,
+      "notes": "Time-restricted for FY2026 mental health counselors."
+    },
+    {
+      "id": "grant-4",
+      "fundName": "College Bridge Scholarship Endowment",
+      "restrictionType": "endowment",
+      "beginningBalanceCents": 22500000,
+      "newAdditionsCents": 7500000,
+      "releasesToUnrestrictedCents": 1500000,
+      "notes": "Principal permanently restricted; 5% spending policy released."
+    }
+  ],
+  "ubitSilos": [
+    {
+      "id": "silo-1",
+      "naicsCode": "541800",
+      "activityName": "Newsletter & Event Program Commercial Advertising",
+      "grossRevenueCents": 4800000,
+      "directExpensesCents": 1800000,
+      "allocatedOverheadCents": 600000,
+      "priorYearSiloNolCents": 0
+    },
+    {
+      "id": "silo-2",
+      "naicsCode": "722515",
+      "activityName": "Streetfront Community Cafe (Unrelated Retail)",
+      "grossRevenueCents": 3400000,
+      "directExpensesCents": 3950000,
+      "allocatedOverheadCents": 750000,
+      "priorYearSiloNolCents": 400000
+    }
+  ]
+}

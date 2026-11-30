@@ -1,0 +1,199 @@
+{
+  "id": "museum-ubit-509a2",
+  "name": "Museum/Association with UBIT",
+  "badge": "Part III §509(a)(2) · 3 UBIT Silos · Large Org",
+  "description": "$2.85M maritime museum under Schedule A Part III §509(a)(2) admissions & membership test, $120/day large-org penalty tier, and 3 separate UBIT NAICS silos demonstrating non-netting.",
+  "profile": {
+    "orgName": "Pacific Maritime Heritage Museum",
+    "einMasked": "XX-XXX9055",
+    "taxYear": 2025,
+    "fiscalYearEndMonth": 9,
+    "prior3YrAvgGrossReceiptsCents": 264000000,
+    "currentGrossReceiptsCents": 285000000,
+    "totalAssetsEndOfYearCents": 425000000,
+    "unrestrictedLiquidAssetsCents": 158000000,
+    "totalContributedRevenueCents": 118000000,
+    "unrestrictedRevenueCents": 219000000,
+    "beginningUnrestrictedNetAssetsCents": 184000000,
+    "publicSupportTestType": "509a2",
+    "daysLateFiled": 0,
+    "hasForm8868Extension": true
+  },
+  "expenses": [
+    {
+      "id": "mus-1",
+      "partIXLine": "Lines 5-10",
+      "label": "Curators, Docents, Conservators & Admin Payroll",
+      "totalCents": 142000000,
+      "allocationBasis": "fte",
+      "programPct": 76,
+      "mgPct": 16,
+      "fundraisingPct": 8
+    },
+    {
+      "id": "mus-2",
+      "partIXLine": "Line 16",
+      "label": "Museum Wing Climate Control, Security & Dock Lease",
+      "totalCents": 48000000,
+      "allocationBasis": "sqft",
+      "programPct": 88,
+      "mgPct": 9,
+      "fundraisingPct": 3
+    },
+    {
+      "id": "mus-3",
+      "partIXLine": "Line 24a",
+      "label": "Exhibit Fabrication, Vessel Restoration & Archival Care",
+      "totalCents": 39000000,
+      "allocationBasis": "direct_program",
+      "programPct": 100,
+      "mgPct": 0,
+      "fundraisingPct": 0
+    },
+    {
+      "id": "mus-4",
+      "partIXLine": "Line 22",
+      "label": "Building & Exhibit Depreciation",
+      "totalCents": 21000000,
+      "allocationBasis": "sqft",
+      "programPct": 86,
+      "mgPct": 14,
+      "fundraisingPct": 0
+    },
+    {
+      "id": "mus-5",
+      "partIXLine": "Line 11",
+      "label": "Audit, Tax 990/990-T CPA & Investment Management",
+      "totalCents": 11500000,
+      "allocationBasis": "direct_mg",
+      "programPct": 10,
+      "mgPct": 85,
+      "fundraisingPct": 5
+    },
+    {
+      "id": "mus-6",
+      "partIXLine": "Line 24b",
+      "label": "Membership Mailings & Annual Maritime Gala",
+      "totalCents": 12500000,
+      "allocationBasis": "direct_fundraising",
+      "programPct": 15,
+      "mgPct": 5,
+      "fundraisingPct": 80
+    }
+  ],
+  "scheduleAYears": [
+    {
+      "year": 2021,
+      "giftsGrantsContributionsCents": 81000000,
+      "membershipFeesCents": 19000000,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 112000000,
+      "investmentIncomeCents": 19500000,
+      "netUbiCents": 4800000,
+      "otherIncomeCents": 2500000
+    },
+    {
+      "year": 2022,
+      "giftsGrantsContributionsCents": 86000000,
+      "membershipFeesCents": 20500000,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 121000000,
+      "investmentIncomeCents": 21000000,
+      "netUbiCents": 5400000,
+      "otherIncomeCents": 2800000
+    },
+    {
+      "year": 2023,
+      "giftsGrantsContributionsCents": 91000000,
+      "membershipFeesCents": 22000000,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 129000000,
+      "investmentIncomeCents": 22500000,
+      "netUbiCents": 6100000,
+      "otherIncomeCents": 3000000
+    },
+    {
+      "year": 2024,
+      "giftsGrantsContributionsCents": 95000000,
+      "membershipFeesCents": 23500000,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 136000000,
+      "investmentIncomeCents": 24000000,
+      "netUbiCents": 6800000,
+      "otherIncomeCents": 3200000
+    },
+    {
+      "year": 2025,
+      "giftsGrantsContributionsCents": 94000000,
+      "membershipFeesCents": 24000000,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 141000000,
+      "investmentIncomeCents": 25500000,
+      "netUbiCents": 7100000,
+      "otherIncomeCents": 3500000
+    }
+  ],
+  "majorDonors": [
+    {
+      "id": "mus-d1",
+      "label": "Harbor Shipping Magnate Estate (Disqualified Person)",
+      "isPublicCharityOrGovt": false,
+      "fiveYearTotalCents": 65000000
+    },
+    {
+      "id": "mus-d2",
+      "label": "State Arts & Heritage Commission (Gov Unit)",
+      "isPublicCharityOrGovt": true,
+      "fiveYearTotalCents": 72000000
+    }
+  ],
+  "restrictedGrants": [
+    {
+      "id": "mus-g1",
+      "fundName": "Historic Schooner Hull Restoration Fund",
+      "restrictionType": "purpose",
+      "beginningBalanceCents": 42000000,
+      "newAdditionsCents": 38000000,
+      "releasesToUnrestrictedCents": 46000000,
+      "notes": "Dry-dock timber & rigging work."
+    },
+    {
+      "id": "mus-g2",
+      "fundName": "Curatorial Chair Permanent Endowment",
+      "restrictionType": "endowment",
+      "beginningBalanceCents": 145000000,
+      "newAdditionsCents": 28000000,
+      "releasesToUnrestrictedCents": 7200000,
+      "notes": "5% board-approved spending draw released."
+    }
+  ],
+  "ubitSilos": [
+    {
+      "id": "mus-s1",
+      "naicsCode": "812930",
+      "activityName": "Evening Commercial Parking Garage Operations",
+      "grossRevenueCents": 11200000,
+      "directExpensesCents": 3400000,
+      "allocatedOverheadCents": 1600000,
+      "priorYearSiloNolCents": 1000000
+    },
+    {
+      "id": "mus-s2",
+      "naicsCode": "722511",
+      "activityName": "Waterfront Bistro & Catering (Non-Visitor Sales)",
+      "grossRevenueCents": 8800000,
+      "directExpensesCents": 9800000,
+      "allocatedOverheadCents": 1800000,
+      "priorYearSiloNolCents": 1400000
+    },
+    {
+      "id": "mus-s3",
+      "naicsCode": "459420",
+      "activityName": "Unrelated Gift Shop Souvenirs & Apparel",
+      "grossRevenueCents": 5400000,
+      "directExpensesCents": 2600000,
+      "allocatedOverheadCents": 900000,
+      "priorYearSiloNolCents": 0
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "major-donor-tipping-alert",
+  "name": "Major-Donor Tipping Alert",
+  "badge": "DANGER · 24.8% Schedule A · 10% Facts Zone",
+  "description": "Two concentrated individual donors totaling $1.205M get clipped by the 2% cap, plunging Schedule A Public Support from 84.2% down to 24.8% — models exact grassroots dollars needed to clear 33.33%.",
+  "profile": {
+    "orgName": "Sierra Civic & Arts Accelerator",
+    "einMasked": "XX-XXX7312",
+    "taxYear": 2025,
+    "fiscalYearEndMonth": 12,
+    "prior3YrAvgGrossReceiptsCents": 49500000,
+    "currentGrossReceiptsCents": 82000000,
+    "totalAssetsEndOfYearCents": 64000000,
+    "unrestrictedLiquidAssetsCents": 19500000,
+    "totalContributedRevenueCents": 78500000,
+    "unrestrictedRevenueCents": 52000000,
+    "beginningUnrestrictedNetAssetsCents": 18500000,
+    "publicSupportTestType": "170b1Avi",
+    "daysLateFiled": 15,
+    "hasForm8868Extension": false
+  },
+  "expenses": [
+    {
+      "id": "tip-1",
+      "partIXLine": "Lines 1-3",
+      "label": "Artist Fellowships & Civic Micro-Grants",
+      "totalCents": 26000000,
+      "allocationBasis": "direct_program",
+      "programPct": 100,
+      "mgPct": 0,
+      "fundraisingPct": 0
+    },
+    {
+      "id": "tip-2",
+      "partIXLine": "Lines 5-10",
+      "label": "Executive Director, Curators & Operations Payroll",
+      "totalCents": 34000000,
+      "allocationBasis": "fte",
+      "programPct": 68,
+      "mgPct": 22,
+      "fundraisingPct": 10
+    },
+    {
+      "id": "tip-3",
+      "partIXLine": "Line 16",
+      "label": "Gallery & Studio Space Lease",
+      "totalCents": 11000000,
+      "allocationBasis": "sqft",
+      "programPct": 82,
+      "mgPct": 13,
+      "fundraisingPct": 5
+    },
+    {
+      "id": "tip-4",
+      "partIXLine": "Line 11",
+      "label": "Legal, Nonprofit Audit & Compliance Advisory",
+      "totalCents": 4800000,
+      "allocationBasis": "direct_mg",
+      "programPct": 10,
+      "mgPct": 85,
+      "fundraisingPct": 5
+    },
+    {
+      "id": "tip-5",
+      "partIXLine": "Line 24",
+      "label": "Major Donor Campaign & Development Consultants",
+      "totalCents": 6200000,
+      "allocationBasis": "direct_fundraising",
+      "programPct": 0,
+      "mgPct": 10,
+      "fundraisingPct": 90
+    }
+  ],
+  "scheduleAYears": [
+    {
+      "year": 2021,
+      "giftsGrantsContributionsCents": 18000000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 1400000,
+      "investmentIncomeCents": 3500000,
+      "netUbiCents": 0,
+      "otherIncomeCents": 500000
+    },
+    {
+      "year": 2022,
+      "giftsGrantsContributionsCents": 24000000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 1900000,
+      "investmentIncomeCents": 4800000,
+      "netUbiCents": 0,
+      "otherIncomeCents": 700000
+    },
+    {
+      "year": 2023,
+      "giftsGrantsContributionsCents": 31000000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 2200000,
+      "investmentIncomeCents": 6200000,
+      "netUbiCents": 0,
+      "otherIncomeCents": 800000
+    },
+    {
+      "year": 2024,
+      "giftsGrantsContributionsCents": 37000000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 2600000,
+      "investmentIncomeCents": 6500000,
+      "netUbiCents": 0,
+      "otherIncomeCents": 1000000
+    },
+    {
+      "year": 2025,
+      "giftsGrantsContributionsCents": 50000000,
+      "membershipFeesCents": 0,
+      "taxRevenuesCents": 0,
+      "exemptFunctionRevenueCents": 3100000,
+      "investmentIncomeCents": 5200000,
+      "netUbiCents": 0,
+      "otherIncomeCents": 800000
+    }
+  ],
+  "majorDonors": [
+    {
+      "id": "tip-d1",
+      "label": "Tech Founder Individual Donor (Donor 1)",
+      "isPublicCharityOrGovt": false,
+      "fiveYearTotalCents": 65000000
+    },
+    {
+      "id": "tip-d2",
+      "label": "Board Chair Family Trust (Donor 2)",
+      "isPublicCharityOrGovt": false,
+      "fiveYearTotalCents": 55500000
+    }
+  ],
+  "restrictedGrants": [
+    {
+      "id": "tip-g1",
+      "fundName": "Public Mural Biennial Grant",
+      "restrictionType": "purpose",
+      "beginningBalanceCents": 9500000,
+      "newAdditionsCents": 18000000,
+      "releasesToUnrestrictedCents": 14500000,
+      "notes": "Multi-site civic installation."
+    },
+    {
+      "id": "tip-g2",
+      "fundName": "FY2026 Fellowship Operating Reserve",
+      "restrictionType": "time",
+      "beginningBalanceCents": 6000000,
+      "newAdditionsCents": 12000000,
+      "releasesToUnrestrictedCents": 6000000,
+      "notes": "Time-restricted for next fiscal year."
+    }
+  ],
+  "ubitSilos": [
+    {
+      "id": "tip-s1",
+      "naicsCode": "531120",
+      "activityName": "Debt-Financed Event Space Commercial Rental",
+      "grossRevenueCents": 1850000,
+      "directExpensesCents": 720000,
+      "allocatedOverheadCents": 280000,
+      "priorYearSiloNolCents": 0
+    }
+  ]
+}

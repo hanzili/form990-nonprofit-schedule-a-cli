@@ -1,0 +1,39 @@
+{
+  "name": "form990-nonprofit-schedule-a-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for IRS Form 990/990-EZ/990-N filing tiers & IRC §6652(c) penalties, Part IX Functional Expense Allocation ($0.00 penny tie-out & Charity Navigator ratios), Schedule A 5-Year Public Support Test (Part II 2% donor cap & tipping solver vs. Part III §509(a)(2)), ASC 958 Net Assets rollforward, and IRC §512(a)(6) NAICS UBIT siloing.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "form990": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "nonprofit",
+    "form-990",
+    "501c3",
+    "schedule-a",
+    "ubit",
+    "asc-958",
+    "accounting",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://form990.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/form990-nonprofit-schedule-a-cli.git"
+  }
+}
